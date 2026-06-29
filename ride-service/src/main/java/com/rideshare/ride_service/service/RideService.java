@@ -150,6 +150,7 @@ public class RideService {
         double a =Math.pow(Math.sin(dLat / 2), 2)
                 +Math.cos(lat1) * Math.cos(lat2)
                 *Math.pow(Math.sin(dLon / 2), 2);
+                // Ye line Earth par do locations ke beech distance nikalne ke formula ka pehla part hai.
 
         double c = 2 * Math.asin(Math.sqrt(a));
         double dustanceKm = 6371 * c;
